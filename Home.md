@@ -5,7 +5,7 @@
 
 Create an sge file including the following two lines:
 
-'module load Beast/v1.8.4'
+> module load Beast/v1.8.4
 
 'logcombiner -trees -burnin 1000000 -resample 20000 input_1.trees input_2.trees output.trees'
 
