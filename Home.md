@@ -11,13 +11,13 @@ Create an sge file including the following two lines:
 
 In this example:
 
-the Beast version is Beast 1.8.4, but other versions could be used. Check the versions available in Albiorix with `module avail`
+* the Beast version is Beast 1.8.4, but other versions could be used. Check the versions available in Albiorix with `module avail`
 
-the flag -trees should be used when .trees files are going to be combined. If you want to combine .log files do not use this flag.
+* the flag -trees should be used when .trees files are going to be combined. If you want to combine .log files do not use this flag.
 
-the burnin is the number of samples to be excluded times the sampling frequency. So, if you want to exclude the first 100 samples and you were sampling every 10000 generations, then your burnin should be 100 x 10000 = 1000000.
+* the burnin is the number of samples to be excluded times the sampling frequency. So, if you want to exclude the first 100 samples and you were sampling every 10000 generations, then your burnin should be 100 x 10000 = 1000000.
 
-the resample value should be a factor of your original sampling frequency. So, 10000 x 2, 10000 x 3, 10000 x 4 ...
+* the resample value should be a factor of your original sampling frequency. So, 10000 x 2, 10000 x 3, 10000 x 4 ...
 
 for more options execute `logcombiner -help`
 
