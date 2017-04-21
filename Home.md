@@ -5,13 +5,13 @@
 
 Create an sge file including the following two lines:
 
-> module load Beast/v1.8.4
+`module load Beast/v1.8.4`
 
-'logcombiner -trees -burnin 1000000 -resample 20000 input_1.trees input_2.trees output.trees'
+`logcombiner -trees -burnin 1000000 -resample 20000 input_1.trees input_2.trees output.trees`
 
 In this example:
 
-the Beast version is Beast 1.8.4, but other versions could be used. Check the versions available in Albiorix with 'module avail'
+the Beast version is Beast 1.8.4, but other versions could be used. Check the versions available in Albiorix with `module avail`
 
 the flag -trees should be used when .trees files are going to be combined. If you want to combine .log files do not use this flag.
 
@@ -19,6 +19,6 @@ the burnin is the number of samples to be excluded times the sampling frequency.
 
 the resample value should be a factor of your original sampling frequency. So, 10000 x 2, 10000 x 3, 10000 x 4 ...
 
-for more options run 'logcombiner -help'
+for more options execute `logcombiner -help`
 
 the input files can be .log files or .trees files resulting from one or several Beast analyses
