@@ -3,7 +3,7 @@
 
 ## How to run LogCombiner in Albiorix
 
-Create an sge file including the following two lines (see an example here https://github.com/angelacano/tutorials/blob/master/LogCombiner.sge):
+1. Create an sge file including the following two lines (see an example here https://github.com/angelacano/tutorials/blob/master/LogCombiner.sge):
 
 `module load Beast/v1.8.4`
 
@@ -22,3 +22,5 @@ In this example:
 for more options execute `logcombiner -help`
 
 the input files can be .log files or .trees files resulting from one or several Beast analyses
+
+2. submit your job with ´qsub LC.sge'
