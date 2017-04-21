@@ -3,7 +3,7 @@
 
 ## How to run LogCombiner in Albiorix
 
-Create an sge file including the following two lines:
+Create an sge file including the following two lines (see an example here https://github.com/angelacano/tutorials/blob/master/LogCombiner.sge):
 
 `module load Beast/v1.8.4`
 
