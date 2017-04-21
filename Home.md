@@ -23,4 +23,4 @@ for more options execute `logcombiner -help`
 
 the input files can be .log files or .trees files resulting from one or several Beast analyses
 
-2. submit your job with ´qsub LC.sge'
+2. submit your job with `qsub LC.sge`
